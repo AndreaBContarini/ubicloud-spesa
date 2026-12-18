@@ -8,25 +8,20 @@ on:
     branches: [main]
     paths-ignore: ["data/**"]
 
-permissions:
-  contents: write
-  pages: write
-  id-token: write
-
 concurrency:
   group: aggiorna
   cancel-in-progress: false
 
 jobs:
+  # Raccoglie i dati e prepara la pagina.
   aggiorna:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     env:
       HAS_TOKEN: ${{ secrets.GH_READ_TOKEN != '' }}
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - name: Leggi i job Ubicloud
         if: env.HAS_TOKEN == 'true'
@@ -43,9 +38,22 @@ jobs:
           git add data
           git diff --cached --quiet || { git commit -m "dati $(date -u +%Y-%m-%dT%H:%MZ)" && git push; }
 
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: .
+
+  # Pubblica in un job separato: quando parte, la pagina caricata è già visibile.
+  # Nello stesso job deploy-pages a volte non la trovava ("No artifacts named github-pages").
+  pubblica:
+    needs: aggiorna
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
       - id: deploy
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
