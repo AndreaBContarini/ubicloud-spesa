@@ -1,30 +1,6 @@
 {
- "last_scan": "2026-12-19T07:31:39Z",
+ "last_scan": "2026-12-19T13:53:24Z",
  "seen_runs": {
-  "company-brain/48527389905": {
-   "attempt": 1,
-   "created": "2026-12-10T10:40:11Z"
-  },
-  "company-brain/48530751845": {
-   "attempt": 1,
-   "created": "2026-12-10T10:59:38Z"
-  },
-  "company-brain/48530765422": {
-   "attempt": 1,
-   "created": "2026-12-10T10:59:43Z"
-  },
-  "company-brain/48535486227": {
-   "attempt": 2,
-   "created": "2026-12-10T11:27:01Z"
-  },
-  "company-brain/48535498758": {
-   "attempt": 1,
-   "created": "2026-12-10T11:27:05Z"
-  },
-  "company-brain/48542969430": {
-   "attempt": 1,
-   "created": "2026-12-10T12:11:18Z"
-  },
   "company-brain/48572316589": {
    "attempt": 1,
    "created": "2026-12-10T14:48:29Z"
@@ -1944,6 +1920,110 @@
   "company-brain/50397584382": {
    "attempt": 1,
    "created": "2026-12-18T22:02:13Z"
+  },
+  "company-brain/50478472215": {
+   "attempt": 1,
+   "created": "2026-12-19T10:52:11Z"
+  },
+  "company-brain/50478556421": {
+   "attempt": 1,
+   "created": "2026-12-19T10:53:08Z"
+  },
+  "company-brain/50479517182": {
+   "attempt": 1,
+   "created": "2026-12-19T11:03:40Z"
+  },
+  "company-brain/50480270678": {
+   "attempt": 1,
+   "created": "2026-12-19T11:11:35Z"
+  },
+  "company-brain/50480736378": {
+   "attempt": 1,
+   "created": "2026-12-19T11:16:43Z"
+  },
+  "company-brain/50480765223": {
+   "attempt": 1,
+   "created": "2026-12-19T11:17:02Z"
+  },
+  "company-brain/50481312555": {
+   "attempt": 1,
+   "created": "2026-12-19T11:22:51Z"
+  },
+  "company-brain/50481653512": {
+   "attempt": 1,
+   "created": "2026-12-19T11:26:40Z"
+  },
+  "company-brain/50481674683": {
+   "attempt": 1,
+   "created": "2026-12-19T11:26:54Z"
+  },
+  "company-brain/50482044708": {
+   "attempt": 1,
+   "created": "2026-12-19T11:31:02Z"
+  },
+  "company-brain/50482319520": {
+   "attempt": 1,
+   "created": "2026-12-19T11:33:58Z"
+  },
+  "company-brain/50482324699": {
+   "attempt": 1,
+   "created": "2026-12-19T11:34:01Z"
+  },
+  "company-brain/50482355435": {
+   "attempt": 1,
+   "created": "2026-12-19T11:34:20Z"
+  },
+  "company-brain/50483324162": {
+   "attempt": 1,
+   "created": "2026-12-19T11:45:07Z"
+  },
+  "company-brain/50487210691": {
+   "attempt": 1,
+   "created": "2026-12-19T12:26:32Z"
+  },
+  "company-brain/50487808827": {
+   "attempt": 1,
+   "created": "2026-12-19T12:32:40Z"
+  },
+  "company-brain/50487819310": {
+   "attempt": 1,
+   "created": "2026-12-19T12:32:46Z"
+  },
+  "company-brain/50488512230": {
+   "attempt": 1,
+   "created": "2026-12-19T12:40:10Z"
+  },
+  "company-brain/50489022210": {
+   "attempt": 1,
+   "created": "2026-12-19T12:45:29Z"
+  },
+  "company-brain/50489591256": {
+   "attempt": 1,
+   "created": "2026-12-19T12:51:32Z"
+  },
+  "company-brain/50491000550": {
+   "attempt": 1,
+   "created": "2026-12-19T13:06:25Z"
+  },
+  "company-brain/50491708463": {
+   "attempt": 1,
+   "created": "2026-12-19T13:13:39Z"
+  },
+  "company-brain/50492178315": {
+   "attempt": 1,
+   "created": "2026-12-19T13:18:35Z"
+  },
+  "company-brain/50492635941": {
+   "attempt": 1,
+   "created": "2026-12-19T13:23:13Z"
+  },
+  "company-brain/50493265428": {
+   "attempt": 1,
+   "created": "2026-12-19T13:30:02Z"
+  },
+  "company-brain/50493535130": {
+   "attempt": 1,
+   "created": "2026-12-19T13:32:36Z"
   },
   "demo-per-company-brain/49229444407": {
    "attempt": 1,
